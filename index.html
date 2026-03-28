@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+</head>
+
+<body>
+     <a href="#" onclick="alert('Thank you for clicking')">click on it </a>
+    <h3>Mobile Phone Lookup</h3>
+    <a href="#" onclick="alert('Appriciated you to choosing us')">
+    <img src="SMIT Lock Screen.jpg" style="width: 250px; height: auto;">
+    <img src="SMIT Wallpaper.jpg" style="width: 250px; height: auto;">
+    <img src="SMIT LOGO.jpg" style="width: 250px; height: auto;">
+    </a>
+
+    <table border="1" cellspacing="5">
+        <tr>
+            <th colspan="10">Index</th>
+            <th colspan="10">Name</th>
+            <th colspan="10">Class</th>
+        </tr>
+        
+        <tr >
+            <td colspan="10">0</td>
+            <td colspan="10">Jhone</td>
+            <td colspan="10">10</td>
+            <td><button onclick="deleterow(this)">Delete</button></td>
+        </tr>
+
+        <tr >
+            <td colspan="10">1</td>
+            <td colspan="10">Doe</td>
+            <td colspan="10">9</td>
+            <td><button onclick="deleterow(this)">Delete</button></td>
+        </tr>
+        <tr>
+            <td colspan="10">2</td>
+            <td colspan="10">MArk</td>
+            <td colspan="10">10</td>
+            <td><button onclick="deleterow(this)">Delete</button></td>
+        </tr>
+        </tr>
+    </table>
+
+
+    <img  id="img" src="SMIT Lock Screen.jpg" style="width: 250px;" 
+     onmouseover="changeImage()" 
+     onmouseout="removeImage()" 
+     >
+
+     
+     <button id="btn" onclick="increase()">increase</button>
+     <button id="btn1" onclick="decrease()">decrease</button>
+
+
+
+    
+    <script src="script.js"></script>
+</body>
+
+</html>
